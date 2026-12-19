@@ -1,7 +1,11 @@
 const express = require('express');
 const router = express.Router();
 const Person = require('./../models/Person');
+<<<<<<< HEAD
 const {jwtAuthMiddleware, generateToken} = require('../jwt');
+=======
+const {jwtAuthMiddleware, generateToken} = require('./../jwt');
+>>>>>>> cb32d5f8e5123038f289a749f290d99446469e78
 
 // POST route to add a person
 router.post('/signup', async (req, res) =>{
